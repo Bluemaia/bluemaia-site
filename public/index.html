@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pt" data-lang="pt">
+<html lang="de" data-lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BlueMaia Digital · Ajuda informática em Lucerna</title>
-<meta name="description" content="Ajuda com o computador em português e alemão, em Lucerna e arredores. Computerhilfe in Luzern auf Deutsch, Portugiesisch, Englisch und Spanisch. Computer help in Lucerne. Ayuda informática en Lucerna.">
+<title>BlueMaia Digital · Computerhilfe in Luzern</title>
+<meta name="description" content="Computerhilfe in Luzern und Umgebung, auf Deutsch, Portugiesisch, Englisch und Spanisch: zu Hause oder per Fernwartung, Preis vorher. Ajuda informática em Lucerna em português.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="canonical" href="https://bluemaia.ch/">
 <link rel="alternate" hreflang="pt" href="https://bluemaia.ch/?lang=pt">
@@ -253,8 +253,8 @@ footer p{margin:0 0 6px}
       <span><b>BlueMaia</b><small>DIGITAL</small></span>
     </a>
     <div class="langs" role="group" aria-label="Idioma / Sprache / Language / Idioma">
-      <button type="button" data-set="pt" aria-pressed="true">PT</button>
-      <button type="button" data-set="de" aria-pressed="false">DE</button>
+      <button type="button" data-set="pt" aria-pressed="false">PT</button>
+      <button type="button" data-set="de" aria-pressed="true">DE</button>
       <button type="button" data-set="en" aria-pressed="false">EN</button>
       <button type="button" data-set="es" aria-pressed="false">ES</button>
     </div>
@@ -451,6 +451,7 @@ footer p{margin:0 0 6px}
       <p>BlueMaia Digital, Francisco Maia<br>Luzernerstrasse 69<br>6014 Luzern, <span lang="pt">Suíça</span><span lang="de">Schweiz</span><span lang="en">Switzerland</span><span lang="es">Suiza</span></p>
       <p>framaia@bluemaia.ch, +41 44 304 82 78</p>
       <p><a href="ajuda.html"><span lang="pt">Ajuda remota</span><span lang="de">Fernhilfe</span><span lang="en">Remote help</span><span lang="es">Ayuda remota</span></a> · <a href="agb.html"><span lang="pt">Condições gerais (AGB)</span><span lang="de">AGB</span><span lang="en">Terms and conditions (AGB)</span><span lang="es">Condiciones generales (AGB)</span></a></p>
+      <p class="seo-links"><span lang="pt"><a href="pt/ajuda-informatica-lucerna">Ajuda informática em Lucerna</a> · <a href="pt/computador-lento">Computador lento</a> · <a href="pt/wifi-impressora">Wi-Fi e impressora</a> · <a href="pt/burlas-internet">Burlas na internet</a> · <a href="pt/site-associacoes">Sites</a></span><span lang="de"><a href="computerhilfe-luzern">Computerhilfe in Luzern</a> · <a href="pc-langsam">PC langsam</a> · <a href="wlan-drucker">WLAN und Drucker</a> · <a href="betrug-schutz">Schutz vor Betrug</a> · <a href="website-verein">Websites</a></span></p>
     </div>
     <div>
       <h3><span lang="pt">Proteção de dados</span><span lang="de">Datenschutz</span><span lang="en">Privacy</span><span lang="es">Protección de datos</span></h3>
@@ -481,7 +482,7 @@ footer p{margin:0 0 6px}
   try{saved=localStorage.getItem('bm-lang')}catch(e){}
   var L=['pt','de','en','es'], nav=(navigator.language||'').slice(0,2).toLowerCase();
   if(saved&&L.indexOf(saved)<0) saved=null;
-  var start=L.indexOf(q)>=0?q:(saved||(L.indexOf(nav)>=0?nav:'pt'));
+  var start=L.indexOf(q)>=0?q:(saved||((nav==='pt'||nav==='de')?nav:'de'));
   setLang(start);
   document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
   var chat=document.querySelector('.chat');

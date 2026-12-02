@@ -2,11 +2,71 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://bluemaia.ch/</loc>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/?lang=pt"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/?lang=de"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bluemaia.ch/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://bluemaia.ch/?lang=es"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/computerhilfe-luzern</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/computerhilfe-luzern"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/ajuda-informatica-lucerna"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/ajuda-informatica-lucerna</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/ajuda-informatica-lucerna"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/computerhilfe-luzern"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pc-langsam</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/pc-langsam"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/computador-lento"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/computador-lento</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/computador-lento"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/pc-langsam"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/wlan-drucker</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/wlan-drucker"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/wifi-impressora"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/wifi-impressora</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/wifi-impressora"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/wlan-drucker"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/betrug-schutz</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/betrug-schutz"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/burlas-internet"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/burlas-internet</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/burlas-internet"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/betrug-schutz"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/website-verein</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/website-verein"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/site-associacoes"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/site-associacoes</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/site-associacoes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/website-verein"/>
   </url>
   <url>
     <loc>https://bluemaia.ch/agb.html</loc>
