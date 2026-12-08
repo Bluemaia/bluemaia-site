@@ -69,6 +69,30 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/website-verein"/>
   </url>
   <url>
+    <loc>https://bluemaia.ch/rechnungen-selbststaendige</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/rechnungen-selbststaendige"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/faturacao-independentes"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/faturacao-independentes</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/faturacao-independentes"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/rechnungen-selbststaendige"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pc-nach-mass</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/pc-nach-mass"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/computador-por-medida"/>
+  </url>
+  <url>
+    <loc>https://bluemaia.ch/pt/computador-por-medida</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://bluemaia.ch/pt/computador-por-medida"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://bluemaia.ch/pc-nach-mass"/>
+  </url>
+  <url>
     <loc>https://bluemaia.ch/agb.html</loc>
     <lastmod>2026-10-20</lastmod>
   </url>
