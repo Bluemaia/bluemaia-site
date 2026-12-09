@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeria · BlueMaia Digital</title>
+<meta name="description" content="Galeria da BlueMaia Digital: imagens do site e dos programas de faturação e de equipamentos. Galerie: Bilder der Website und der Programme (Beispieldaten).">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="canonical" href="https://bluemaia.ch/galeria">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bluemaia.ch/galeria">
+<meta property="og:title" content="Galeria · BlueMaia Digital">
+<meta property="og:description" content="Ajuda informática em Lucerna em português, alemão, inglês e espanhol. Computerhilfe in Luzern, auch per Fernwartung.">
+<meta property="og:image" content="https://bluemaia.ch/assets/logo-mark.png">
+
+<style>
+@font-face{font-family:"Lexend";src:url(assets/lexend.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  --ink:#0B3A63;      /* texto e fundos escuros */
+  --navy:#0E5082;     /* azul escuro do cartão */
+  --blue:#127BB3;     /* azul BlueMaia */
+  --sky:#2A9FD8;      /* azul claro do logótipo */
+  --paper:#F4F8FB;    /* fundo */
+  --mist:#DCEAF4;     /* linhas e bolhas */
+  --wa:#0E7A52;       /* botão WhatsApp (contraste AA com branco) */
+  --muted:#4A6680;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Lexend",system-ui,sans-serif;font-size:1.0625rem;line-height:1.6;font-weight:350}
+img{max-width:100%;display:block}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* idioma: só mostra a língua ativa */
+html[data-lang="pt"] [lang]:not(html):not([lang="pt"]){display:none!important}
+html[data-lang="de"] [lang]:not(html):not([lang="de"]){display:none!important}
+html[data-lang="en"] [lang]:not(html):not([lang="en"]){display:none!important}
+html[data-lang="es"] [lang]:not(html):not([lang="es"]){display:none!important}
+
+/* cabeçalho */
+header{position:sticky;top:0;z-index:10;background:rgba(244,248,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--mist)}
+.bar{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand img{height:38px;width:auto}
+.brand b{font-weight:650;font-size:1.15rem;letter-spacing:-.01em}
+.brand small{display:block;font-size:.72rem;color:var(--blue);font-weight:500;letter-spacing:.18em;margin-top:-4px}
+.langs{display:flex;border:1.5px solid var(--navy);border-radius:999px;overflow:hidden}
+.langs button{font:inherit;font-size:.88rem;font-weight:600;border:0;background:transparent;color:var(--navy);padding:6px 11px;cursor:pointer}
+@media (max-width:420px){.langs button{padding:6px 8px;font-size:.82rem}.bar{gap:10px}}
+.langs button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:600;text-decoration:none;border-radius:12px;padding:14px 22px;line-height:1.2}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#0B6644}
+.btn-line{color:var(--navy);border:1.5px solid var(--navy)}
+.btn-line:hover{background:var(--mist)}
+.bar .btn{padding:9px 14px;font-size:.92rem}
+@media (max-width:560px){.bar .btn span{display:none}.brand small{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding:64px 20px 40px}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.08;letter-spacing:-.025em;font-weight:650;margin:0 0 22px;max-width:16ch}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:52ch;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.note{margin-top:18px;font-size:.95rem;color:var(--muted)}
+@media (max-width:880px){.hero{grid-template-columns:1fr;gap:40px;padding:36px 20px 24px}}
+
+/* conversa: o elemento de destaque */
+.chat{background:var(--navy);border-radius:28px 28px 28px 6px;padding:22px 18px 26px;box-shadow:0 30px 60px -30px rgba(11,58,99,.55);position:relative}
+.chat-head{display:flex;align-items:center;gap:12px;color:#fff;padding:0 6px 16px;border-bottom:1px solid rgba(255,255,255,.14);margin-bottom:18px}
+.chat-head img{width:40px;height:40px;background:#fff;border-radius:50%;padding:6px;object-fit:contain}
+.chat-head b{display:block;font-weight:600}
+.chat-head span{font-size:.82rem;opacity:.75}
+.msg{max-width:84%;padding:11px 15px 9px;border-radius:18px;margin:0 0 10px;font-size:.98rem;line-height:1.45}
+.msg time{display:block;text-align:right;font-size:.72rem;opacity:.6;margin-top:3px}
+.msg.in{background:#fff;color:var(--ink);border-bottom-left-radius:5px}
+.msg.out{background:var(--sky);color:#04223D;margin-left:auto;border-bottom-right-radius:5px}
+.msg.out.done{background:#BFE3F6}
+.js .msg{opacity:0;transform:translateY(8px)}
+.js .chat.play .msg{animation:pop .45s ease forwards}
+.js .chat.play .msg:nth-of-type(2){animation-delay:.9s}
+.js .chat.play .msg:nth-of-type(3){animation-delay:2s}
+@keyframes pop{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.js .msg{opacity:1;transform:none}.js .chat.play .msg{animation:none}}
+
+/* secções */
+section{padding:72px 0}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.15;letter-spacing:-.02em;font-weight:620;margin:0 0 14px}
+.intro{color:var(--muted);max-width:60ch;margin:0 0 40px}
+
+/* passos (sequência real) */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.steps li{counter-increment:s;padding-top:20px;border-top:3px solid var(--blue)}
+.steps li::before{content:counter(s);display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;font-weight:650;margin-bottom:14px}
+.steps h3{font-size:1.2rem;font-weight:600;margin:0 0 6px}
+.steps p{margin:0;color:var(--muted)}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+
+/* serviços */
+.services{background:#fff;border-block:1px solid var(--mist)}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px}
+.svc > div{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--mist)}
+.svc svg{width:30px;height:30px;color:var(--blue);margin-top:4px}
+.svc h3{font-size:1.15rem;font-weight:600;margin:0 0 4px}
+.svc p{margin:0;color:var(--muted)}
+@media (max-width:760px){.svc{grid-template-columns:1fr}}
+
+/* Preços */
+.prices{background:#fff;border-top:1px solid var(--mist);border-bottom:1px solid var(--mist)}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;margin-top:8px;align-items:start}
+.pgrid{grid-template-rows:auto auto 1fr}
+.pcol:nth-child(3){grid-column:2;grid-row:1 / span 3}
+.pcol h3{font-size:1rem;font-weight:600;color:var(--blue);text-transform:uppercase;letter-spacing:.08em;margin:0 0 6px}
+.pcol dl{margin:0}
+.pcol dl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:11px 0;border-bottom:1px solid var(--mist)}
+.pcol dt{color:var(--ink)}
+.pcol dd{margin:0;font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pcol dt small{display:block;font-size:.85rem;color:var(--muted);line-height:1.4;margin-top:2px}
+.psub{font-size:.9rem;color:var(--muted);margin:-2px 0 6px}
+.pnote{color:var(--muted);font-size:.95rem;margin:22px 0 0;max-width:80ch}
+@media (max-width:820px){.pgrid{grid-template-columns:1fr;grid-template-rows:none}.pcol:nth-child(3){grid-column:auto;grid-row:auto}}
+.pdetails summary{list-style:none;display:inline-flex;align-items:center;gap:8px;cursor:pointer;margin-top:6px}
+.pdetails summary::-webkit-details-marker{display:none}
+.pdetails .chev{width:18px;height:18px;transition:transform .2s}
+.pdetails[open] .chev{transform:rotate(180deg)}
+.pdetails[open] summary{margin-bottom:18px}
+@media (prefers-reduced-motion:reduce){.pdetails .chev{transition:none}}
+/* Assistente guiado */
+[hidden]{display:none!important}
+.hlp-fab{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;background:var(--ink);color:#fff;font:inherit;font-weight:600;font-size:.95rem;padding:12px 18px;cursor:pointer;box-shadow:0 6px 20px rgba(11,58,99,.28)}
+.hlp-fab:hover{background:var(--blue)}
+.hlp-fab svg{width:20px;height:20px}
+.hlp{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(80px + env(safe-area-inset-bottom,0px));z-index:31;width:min(370px,calc(100vw - 32px));max-height:min(72vh,600px);display:flex;flex-direction:column;background:#fff;border:1px solid var(--mist);border-radius:18px;box-shadow:0 14px 40px rgba(11,58,99,.25);overflow:hidden}
+.hlp-head{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--ink);color:#fff}
+.hlp-head img{width:22px;height:25px;filter:brightness(0) invert(1)}
+.hlp-head b{flex:1;font-weight:600}
+.hlp-x{border:0;background:none;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:2px 6px;border-radius:6px}
+.hlp-body{padding:14px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;font-size:.95rem}
+.hlp-msg{background:var(--paper);border:1px solid var(--mist);border-radius:4px 14px 14px 14px;padding:10px 12px;max-width:92%}
+.hlp-me{align-self:flex-end;background:var(--blue);color:#fff;border:0;border-radius:14px 4px 14px 14px}
+.hlp-msg ol{margin:6px 0 0;padding-left:20px;display:grid;gap:6px}
+.hlp-opts{display:flex;flex-wrap:wrap;gap:8px}
+.hlp-opts button{font:inherit;font-size:.9rem;border:1px solid var(--blue);background:#fff;color:var(--ink);border-radius:999px;padding:7px 12px;cursor:pointer;text-align:left}
+.hlp-opts button:hover{background:var(--mist)}
+.hlp-wa{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;border-radius:12px;padding:10px 16px}
+.hlp-wa:hover{background:#0B6644}
+.hlp-note{font-size:.75rem;color:var(--muted);padding:0 14px 12px}
+@media (max-width:480px){.hlp-fab span{display:none}.hlp-fab{padding:14px}}
+@media print{.hlp-fab,.hlp{display:none!important}}
+/* BlueMaia Connect */
+.connect{background:var(--ink);color:#fff}
+.connect .grid{display:grid;grid-template-columns:1.6fr .7fr;gap:48px;align-items:center}
+.connect h2{color:#fff}
+.connect p{color:#C9DDEC;max-width:56ch}
+.connect ul{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:12px}
+.connect li{display:flex;gap:12px;align-items:flex-start}
+.connect li svg{width:22px;height:22px;color:var(--sky);flex:none;margin-top:3px}
+.badge{display:inline-block;background:rgba(42,159,216,.18);color:#9FD6F2;border-radius:999px;padding:4px 12px;font-size:.88rem;font-weight:500;margin-bottom:14px}
+.connect .btn-line{color:#fff;border-color:#fff}
+.connect .btn-line:hover{background:rgba(255,255,255,.1)}
+@media (max-width:820px){.connect .grid{grid-template-columns:1fr}}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 10px}
+.plan{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px 20px 16px}
+.plan-fam{border-color:var(--sky);background:rgba(42,159,216,.12)}
+.plan h3{margin:0;font-size:1.1rem;font-weight:600;color:#fff}
+.plan-price{margin:6px 0 0!important;font-size:1.9rem;font-weight:650;color:#fff!important;line-height:1.1}
+.plan-price small{font-size:.95rem;font-weight:400;color:#C9DDEC}
+.plan-year{margin:2px 0 14px!important;font-size:.88rem}
+.plan ul{gap:9px!important}
+.plan li{font-size:.94rem;line-height:1.45}
+.plan li svg{width:18px!important;height:18px!important}
+.plan-note{font-size:.9rem;margin:6px 0 0}
+@media (max-width:640px){.plans{grid-template-columns:1fr}}
+
+
+.survey{padding:40px 0}
+.survey .box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:#fff;border:1px solid var(--mist);border-left:5px solid var(--sky);border-radius:14px;padding:24px 28px}
+.survey h2{font-size:1.3rem;margin:0 0 4px}
+.survey p{margin:0;color:var(--muted);max-width:60ch}
+
+/* sobre, galeria, assinatura */
+.hand,.hi,.sign{font-family:"Segoe Script","Bradley Hand","Marker Felt","Chalkboard SE","Comic Sans MS",cursive}
+.hi{font-size:1.35rem;color:var(--blue);margin:0 0 4px;transform:rotate(-2deg);transform-origin:left;display:inline-block}
+.polaroid{position:relative;display:inline-block;background:#fff;padding:10px 10px 6px;border-radius:3px;box-shadow:0 14px 30px -14px rgba(11,58,99,.5);transform:rotate(-2.5deg);margin:6px 0 26px}
+.polaroid::before{content:"";position:absolute;left:50%;top:-12px;width:84px;height:24px;margin-left:-42px;background:rgba(18,123,179,.22);transform:rotate(3deg)}
+.me{display:block;width:170px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.polaroid .hand{display:block;text-align:center;color:var(--navy);font-size:.95rem;padding:8px 0 4px}
+.sign{font-size:1.7rem;color:var(--navy);margin:2px 0 0;transform:rotate(-3deg);transform-origin:left;display:inline-block}
+.contact .note{color:var(--muted);margin:0 0 16px;max-width:36ch}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:22px}
+.gal-i{margin:0;background:#fff;border:1px solid var(--mist);border-radius:16px;overflow:hidden}
+.gal-i img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;object-position:top;background:var(--paper)}
+.gal-i figcaption{padding:12px 16px;font-size:.95rem;color:var(--muted)}
+.gal-dlg{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:94vh}
+.gal-dlg::backdrop{background:rgba(11,58,99,.7)}
+.gal-dlg img{display:block;max-width:100%;max-height:90vh;border-radius:12px;background:#fff}
+.gal-dlg button{position:absolute;right:8px;top:8px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+footer .made{margin-top:24px;padding-top:16px;border-top:1px solid var(--mist);text-align:center}
+footer .made p{margin:0}
+/* sobre e contacto */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px}
+.contact dt{color:var(--muted)}
+.contact dd{margin:0;font-weight:500}
+@media (max-width:760px){.duo{grid-template-columns:1fr;gap:40px}}
+
+/* Avaliações */
+.reviews{padding-top:64px}
+.rv-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:28px}
+.rv-head .intro{margin:0}
+.rv-avg{font-size:1.05rem;color:var(--muted);margin:6px 0 0}
+.rv-avg b{color:var(--ink);font-size:1.35rem}
+.stars{color:#E0A100;letter-spacing:2px;font-size:1.1rem}
+.rv-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.rv{background:#fff;border:1px solid var(--mist);border-radius:16px;padding:20px 22px;margin:0;display:flex;flex-direction:column;gap:10px}
+.rv blockquote{margin:0;white-space:pre-line}
+.rv figcaption{font-size:.92rem;color:var(--muted)}
+.rv figcaption b{color:var(--ink);font-weight:600}
+.rv-empty{color:var(--muted);max-width:60ch;margin:0}
+.rv-dlg{border:0;border-radius:18px;padding:0;width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 32px);color:var(--ink);box-shadow:0 30px 70px -20px rgba(11,58,99,.45)}
+.rv-dlg::backdrop{background:rgba(11,58,99,.45)}
+.rv-dlg form{padding:24px;display:grid;gap:14px}
+.rv-dlg h3{margin:0;font-size:1.3rem;font-weight:620}
+.rv-dlg label{display:grid;gap:5px;font-weight:500;font-size:.95rem}
+.rv-dlg small{font-weight:350;color:var(--muted)}
+.rv-dlg input[type=text],.rv-dlg textarea{font:inherit;font-weight:350;color:var(--ink);border:1.5px solid var(--mist);border-radius:10px;padding:10px 12px;width:100%}
+.rv-dlg textarea{min-height:120px;resize:vertical}
+.rv-dlg fieldset{border:0;padding:0;margin:0}
+.rv-dlg legend{font-weight:500;font-size:.95rem;margin-bottom:4px}
+.rv-stars{display:inline-flex;flex-direction:row-reverse;gap:2px}
+.rv-stars input{position:absolute;opacity:0;width:1px;height:1px}
+.rv-stars label{font-size:2rem;line-height:1;color:#C9D6E0;cursor:pointer;padding:0 2px}
+.rv-stars input:checked~label,.rv-stars label:hover,.rv-stars label:hover~label{color:#E0A100}
+.rv-stars input:focus-visible+label{outline:3px solid var(--sky);border-radius:4px}
+.rv-dlg .chk{display:flex;gap:10px;align-items:flex-start;font-weight:350}
+.rv-dlg .chk input{margin-top:5px;width:18px;height:18px;flex:none}
+.rv-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.rv-actions{display:flex;flex-wrap:wrap;gap:10px}
+.reviews .rv-head .btn-line{background:transparent;cursor:pointer}
+.reviews .rv-head .btn-line:hover{background:var(--mist)}
+.rv-actions .btn{border:0;cursor:pointer}
+.rv-actions .btn-line{background:#fff;border:1.5px solid var(--navy)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--navy)}
+.rv-status{margin:0;font-size:.95rem}
+.rv-status.err{color:#A3361A}
+.rv-status.ok{color:var(--wa)}
+
+footer{border-top:1px solid var(--mist);padding:36px 0 48px;font-size:.9rem;color:var(--muted)}
+footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+footer h3{font-size:.95rem;color:var(--ink);margin:0 0 6px;font-weight:600}
+footer p{margin:0 0 6px}
+@media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+/*menu-css*/
+.menu{background:#fff;border-bottom:1px solid var(--mist)}
+.menu-in{max-width:var(--mw,1120px);margin:0 auto;padding:10px 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.menu-in::-webkit-scrollbar{display:none}
+.menu a{flex:none;text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;border:1.5px solid var(--mist);background:var(--paper);border-radius:999px;padding:8px 15px;white-space:nowrap}
+.menu a:hover{border-color:var(--blue)}
+.menu a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:22px}
+.hub{display:block;background:#fff;border:1.5px solid var(--mist);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.hub:hover{border-color:var(--blue)}
+.hub b{display:block;font-weight:620;font-size:1.05rem;margin-bottom:4px;color:var(--navy)}
+.hub span{color:var(--muted);font-size:.97rem}
+/*menu-css-end*/
+.gal-sec{margin-top:40px}.gal-sec h3{margin:0;font-size:1.3rem;color:var(--navy)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="BlueMaia Digital">
+      <img src="assets/logo-mark.png" alt="" width="33" height="38">
+      <span><b>BlueMaia</b><small>DIGITAL</small></span>
+    </a>
+    <div class="langs" role="group" aria-label="Idioma / Sprache / Language / Idioma">
+      <button type="button" data-set="pt" aria-pressed="false">PT</button>
+      <button type="button" data-set="de" aria-pressed="true">DE</button>
+      <button type="button" data-set="en" aria-pressed="false">EN</button>
+      <button type="button" data-set="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="btn btn-wa js-wa" href="https://wa.me/41443048278">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+</header>
+<!--menu:start--><nav class="menu" aria-label="Menu"><div class="menu-in" lang="pt"><a href="/">Início</a><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a><a href="/pt/computador-lento">Computador lento</a><a href="/pt/wifi-impressora">Wi-Fi e impressora</a><a href="/pt/burlas-internet">Burlas na internet</a><a href="/pt/site-associacoes">Sites</a><a href="/pt/faturacao-independentes">Faturas</a><a href="/pt/computador-por-medida">PC à medida</a><a href="/#precos">Preços</a><a href="/galeria">Galeria</a><a href="/#contacto">Contacto</a></div><div class="menu-in" lang="de"><a href="/">Startseite</a><a href="/computerhilfe-luzern">Computerhilfe</a><a href="/pc-langsam">PC langsam</a><a href="/wlan-drucker">WLAN &amp; Drucker</a><a href="/betrug-schutz">Betrugsschutz</a><a href="/website-verein">Websites</a><a href="/rechnungen-selbststaendige">Rechnungen</a><a href="/pc-nach-mass">PC nach Mass</a><a href="/#precos">Preise</a><a href="/galeria">Galerie</a><a href="/#contacto">Kontakt</a></div><div class="menu-in" lang="en"><a href="/#servicos">Services</a><a href="/#precos">Prices</a><a href="/galeria" aria-current="page">Gallery</a><a href="/#connect">BlueMaia Connect</a><a href="/#avaliacoes">Reviews</a><a href="/#contacto">Contact</a></div><div class="menu-in" lang="es"><a href="/#servicos">Servicios</a><a href="/#precos">Precios</a><a href="/galeria" aria-current="page">Galería</a><a href="/#connect">BlueMaia Connect</a><a href="/#avaliacoes">Opiniones</a><a href="/#contacto">Contacto</a></div></nav><!--menu:end-->
+
+<main id="top">
+  <section id="galeria">
+    <div class="wrap">
+      <h1><span lang="pt">Galeria</span><span lang="de">Galerie</span><span lang="en">Gallery</span><span lang="es">Galería</span></h1>
+      <p class="intro"><span lang="pt">Imagens do site e dos programas que uso no trabalho. Os programas aparecem com dados de exemplo, nunca com dados de clientes.</span><span lang="de">Bilder der Website und der Programme, die ich bei der Arbeit nutze. Die Programme zeigen Beispieldaten, nie Kundendaten.</span><span lang="en">Pictures of the website and the programs I use at work. The programs show sample data, never customer data.</span><span lang="es">Imágenes del sitio y de los programas que uso en mi trabajo. Los programas muestran datos de ejemplo, nunca datos de clientes.</span></p>
+      <!--gal:start-->
+<section class="gal-sec"><h3><span lang="pt">O site</span><span lang="de">Die Website</span><span lang="en">The website</span><span lang="es">El sitio web</span></h3><div class="gal"><figure class="gal-i"><a href="/assets/galeria/site/_g/pagina-inicial.jpg" class="gal-a"><img src="/assets/galeria/site/_t/pagina-inicial.jpg" alt="Página inicial do site" loading="lazy"></a><figcaption><span lang="pt">Página inicial do site</span><span lang="de">Startseite der Website</span><span lang="en">The website home page</span><span lang="es">Página de inicio del sitio</span></figcaption></figure><figure class="gal-i"><a href="/assets/galeria/site/_g/site-no-telemovel.jpg" class="gal-a"><img src="/assets/galeria/site/_t/site-no-telemovel.jpg" alt="O site no telemóvel" loading="lazy"></a><figcaption><span lang="pt">O site no telemóvel</span><span lang="de">Die Website auf dem Handy</span><span lang="en">The website on a phone</span><span lang="es">El sitio en el móvil</span></figcaption></figure><figure class="gal-i"><a href="/assets/galeria/site/_g/menu-ajuda-por-assunto.jpg" class="gal-a"><img src="/assets/galeria/site/_t/menu-ajuda-por-assunto.jpg" alt="Menu com a ajuda por assunto" loading="lazy"></a><figcaption><span lang="pt">Menu com a ajuda por assunto</span><span lang="de">Menü mit Hilfe nach Thema</span><span lang="en">Menu with help by topic</span><span lang="es">Menú con ayuda por tema</span></figcaption></figure><figure class="gal-i"><a href="/assets/galeria/site/_g/pagina-de-servico.jpg" class="gal-a"><img src="/assets/galeria/site/_t/pagina-de-servico.jpg" alt="Uma página de serviço" loading="lazy"></a><figcaption><span lang="pt">Uma página de serviço</span><span lang="de">Eine Leistungsseite</span><span lang="en">A service page</span><span lang="es">Una página de servicio</span></figcaption></figure></div></section>
+<section class="gal-sec"><h3><span lang="pt">Programa de faturação</span><span lang="de">Programm für Rechnungen</span><span lang="en">Invoicing program</span><span lang="es">Programa de facturación</span></h3><div class="gal"><figure class="gal-i"><a href="/assets/galeria/faturacao/_g/fatura-com-qr.jpg" class="gal-a"><img src="/assets/galeria/faturacao/_t/fatura-com-qr.jpg" alt="Fatura com QR-fatura suíça (dados de exemplo)" loading="lazy"></a><figcaption><span lang="pt">Fatura com QR-fatura suíça (dados de exemplo)</span><span lang="de">Rechnung mit Schweizer QR-Zahlteil (Beispieldaten)</span><span lang="en">Invoice with Swiss QR bill (sample data)</span><span lang="es">Factura con QR suizo (datos de ejemplo)</span></figcaption></figure><figure class="gal-i"><a href="/assets/galeria/faturacao/_g/orcamento-offerte.jpg" class="gal-a"><img src="/assets/galeria/faturacao/_t/orcamento-offerte.jpg" alt="Orçamento com linhas opcionais (dados de exemplo)" loading="lazy"></a><figcaption><span lang="pt">Orçamento com linhas opcionais (dados de exemplo)</span><span lang="de">Offerte mit optionalen Leistungen (Beispieldaten)</span><span lang="en">Quote with optional items (sample data)</span><span lang="es">Presupuesto con partidas opcionales (datos de ejemplo)</span></figcaption></figure></div></section>
+<section class="gal-sec"><h3><span lang="pt">Equipamentos (portáteis ReBoot)</span><span lang="de">Geräte (ReBoot-Laptops)</span><span lang="en">Equipment (ReBoot laptops)</span><span lang="es">Equipos (portátiles ReBoot)</span></h3><div class="gal"><figure class="gal-i"><a href="/assets/galeria/equipamentos/_g/portateis-reboot.jpg" class="gal-a"><img src="/assets/galeria/equipamentos/_t/portateis-reboot.jpg" alt="Registo dos portáteis recondicionados (dados de exemplo)" loading="lazy"></a><figcaption><span lang="pt">Registo dos portáteis recondicionados (dados de exemplo)</span><span lang="de">Verzeichnis der aufbereiteten Laptops (Beispieldaten)</span><span lang="en">Register of refurbished laptops (sample data)</span><span lang="es">Registro de portátiles reacondicionados (datos de ejemplo)</span></figcaption></figure></div></section>
+<section class="gal-sec"><h3><span lang="pt">Programa de trabalho da BlueMaia</span><span lang="de">Das Arbeitsprogramm von BlueMaia</span><span lang="en">The BlueMaia work program</span><span lang="es">El programa de trabajo de BlueMaia</span></h3><div class="gal"><figure class="gal-i"><a href="/assets/galeria/programa/_g/painel-inicial.jpg" class="gal-a"><img src="/assets/galeria/programa/_t/painel-inicial.jpg" alt="Painel inicial: marcações, dinheiro e portáteis (dados de exemplo)" loading="lazy"></a><figcaption><span lang="pt">Painel inicial: marcações, dinheiro e portáteis (dados de exemplo)</span><span lang="de">Startseite: Termine, Geld und Laptops (Beispieldaten)</span><span lang="en">Home screen: appointments, money and laptops (sample data)</span><span lang="es">Inicio: citas, dinero y portátiles (datos de ejemplo)</span></figcaption></figure><figure class="gal-i"><a href="/assets/galeria/programa/_g/trabalhos-e-dinheiro.jpg" class="gal-a"><img src="/assets/galeria/programa/_t/trabalhos-e-dinheiro.jpg" alt="Trabalhos e pagamentos (dados de exemplo)" loading="lazy"></a><figcaption><span lang="pt">Trabalhos e pagamentos (dados de exemplo)</span><span lang="de">Aufträge und Zahlungen (Beispieldaten)</span><span lang="en">Jobs and payments (sample data)</span><span lang="es">Trabajos y pagos (datos de ejemplo)</span></figcaption></figure><figure class="gal-i"><a href="/assets/galeria/programa/_g/fichas-de-clientes.jpg" class="gal-a"><img src="/assets/galeria/programa/_t/fichas-de-clientes.jpg" alt="Fichas de clientes (dados de exemplo)" loading="lazy"></a><figcaption><span lang="pt">Fichas de clientes (dados de exemplo)</span><span lang="de">Kundenkarten (Beispieldaten)</span><span lang="en">Customer records (sample data)</span><span lang="es">Fichas de clientes (datos de ejemplo)</span></figcaption></figure></div></section>
+<!--gal:end-->
+    </div>
+    <dialog class="gal-dlg" id="galDlg"><form method="dialog"><button aria-label="Fechar / Schliessen / Close">×</button></form><img alt=""></dialog>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <h3>Impressum</h3>
+      <p>BlueMaia Digital, Francisco Maia<br>Luzernerstrasse 69<br>6014 Luzern, <span lang="pt">Suíça</span><span lang="de">Schweiz</span><span lang="en">Switzerland</span><span lang="es">Suiza</span></p>
+      <p>framaia@bluemaia.ch</p>
+      <p><a href="ajuda.html"><span lang="pt">Ajuda remota</span><span lang="de">Fernhilfe</span><span lang="en">Remote help</span><span lang="es">Ayuda remota</span></a> · <a href="agb.html"><span lang="pt">Condições gerais (AGB)</span><span lang="de">AGB</span><span lang="en">Terms and conditions (AGB)</span><span lang="es">Condiciones generales (AGB)</span></a></p>
+      <p class="seo-links"><span lang="pt"><a href="pt/ajuda-informatica-lucerna">Ajuda informática em Lucerna</a> · <a href="pt/computador-lento">Computador lento</a> · <a href="pt/wifi-impressora">Wi-Fi e impressora</a> · <a href="pt/burlas-internet">Burlas na internet</a> · <a href="pt/site-associacoes">Sites</a> · <a href="pt/faturacao-independentes">Faturas para independentes</a> · <a href="pt/computador-por-medida">Computador à medida</a></span><span lang="de"><a href="computerhilfe-luzern">Computerhilfe in Luzern</a> · <a href="pc-langsam">PC langsam</a> · <a href="wlan-drucker">WLAN und Drucker</a> · <a href="betrug-schutz">Schutz vor Betrug</a> · <a href="website-verein">Websites</a> · <a href="rechnungen-selbststaendige">Rechnungen für Selbstständige</a> · <a href="pc-nach-mass">Computer nach Mass</a></span></p>
+    </div>
+    <div>
+      <h3><span lang="pt">Proteção de dados</span><span lang="de">Datenschutz</span><span lang="en">Privacy</span><span lang="es">Protección de datos</span></h3>
+      <p><span lang="pt">Os seus dados só são usados para responder ao seu pedido. O acesso remoto só acontece com a sua autorização. Este site não usa cookies nem ferramentas de rastreamento. O questionário é feito no Google Forms. As avaliações ficam guardadas no nosso próprio servidor na Suíça; só publicamos o nome, a localidade e o texto que indicar, depois de verificados. Para apagar a sua avaliação, basta um e-mail.</span><span lang="de">Ihre Daten werden nur zur Bearbeitung Ihrer Anfrage verwendet. Fernwartung erfolgt nur mit Ihrer Erlaubnis. Diese Website verwendet keine Cookies und kein Tracking. Die Umfrage läuft über Google Forms. Bewertungen werden auf unserem eigenen Server in der Schweiz gespeichert; veröffentlicht werden nach einer Prüfung nur Name, Ort und Text, die Sie angeben. Für eine Löschung genügt eine E-Mail.</span><span lang="en">Your data is only used to respond to your request. Remote access only happens with your permission. This website uses no cookies or tracking tools. The survey runs on Google Forms. Reviews are stored on our own server in Switzerland; only the name, town and text you provide are published, after checking. To delete your review, just send an email.</span><span lang="es">Sus datos solo se usan para responder a su solicitud. El acceso remoto solo se realiza con su autorización. Este sitio web no usa cookies ni herramientas de seguimiento. El cuestionario funciona con Google Forms. Las opiniones se guardan en nuestro propio servidor en Suiza; solo publicamos el nombre, la localidad y el texto que indique, tras revisarlos. Para borrar su opinión, basta con un correo.</span></p>
+    </div>
+  </div>
+<div class="wrap made"><p><span lang="pt">Site feito em Luzern pela <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span><span lang="de">Gemacht in Luzern von <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span><span lang="en">Made in Lucerne by <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span><span lang="es">Hecho en Lucerna por <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span></p></div>
+</footer>
+<script>
+(function(){
+  var root=document.documentElement; root.classList.add('js'); var phone='41443048278';
+  var T={pt:['Galeria · BlueMaia Digital','Olá Francisco, preciso de ajuda com o computador.'],de:['Galerie · BlueMaia Digital','Hallo Francisco, ich brauche Hilfe mit meinem Computer.'],en:['Gallery · BlueMaia Digital','Hi Francisco, I need help with my computer.'],es:['Galería · BlueMaia Digital','Hola Francisco, necesito ayuda con mi ordenador.']};
+  function setLang(l){root.setAttribute('data-lang',l);root.lang=l;document.title=T[l][0];
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)});
+    document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/'+phone+'?text='+encodeURIComponent(T[l][1])});
+    try{localStorage.setItem('bm-lang',l)}catch(e){}}
+  var q=new URLSearchParams(location.search).get('lang'),saved=null;try{saved=localStorage.getItem('bm-lang')}catch(e){}
+  var L=['pt','de','en','es'],nav=(navigator.language||'').slice(0,2).toLowerCase();if(saved&&L.indexOf(saved)<0)saved=null;
+  setLang(L.indexOf(q)>=0?q:(saved||((nav==='pt'||nav==='de')?nav:'de')));
+  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.set)})});
+  var d=document.getElementById('galDlg');if(d&&d.showModal){var im=d.querySelector('img');
+    document.querySelectorAll('.gal-a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;d.showModal()})});
+    d.addEventListener('click',function(e){if(e.target===d||e.target===im)d.close()})}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+fatura-com-qr.jpg | Fatura com QR-fatura suíça (dados de exemplo) | Rechnung mit Schweizer QR-Zahlteil (Beispieldaten) | Invoice with Swiss QR bill (sample data) | Factura con QR suizo (datos de ejemplo)
+orcamento-offerte.jpg | Orçamento com linhas opcionais (dados de exemplo) | Offerte mit optionalen Leistungen (Beispieldaten) | Quote with optional items (sample data) | Presupuesto con partidas opcionales (datos de ejemplo)

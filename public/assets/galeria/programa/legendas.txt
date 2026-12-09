@@ -1,0 +1,3 @@
+painel-inicial.jpg | Painel inicial: marcações, dinheiro e portáteis (dados de exemplo) | Startseite: Termine, Geld und Laptops (Beispieldaten) | Home screen: appointments, money and laptops (sample data) | Inicio: citas, dinero y portátiles (datos de ejemplo)
+trabalhos-e-dinheiro.jpg | Trabalhos e pagamentos (dados de exemplo) | Aufträge und Zahlungen (Beispieldaten) | Jobs and payments (sample data) | Trabajos y pagos (datos de ejemplo)
+fichas-de-clientes.jpg | Fichas de clientes (dados de exemplo) | Kundenkarten (Beispieldaten) | Customer records (sample data) | Fichas de clientes (datos de ejemplo)

@@ -1,0 +1,4 @@
+pagina-inicial.jpg | Página inicial do site | Startseite der Website | The website home page | Página de inicio del sitio
+site-no-telemovel.jpg | O site no telemóvel | Die Website auf dem Handy | The website on a phone | El sitio en el móvil
+menu-ajuda-por-assunto.jpg | Menu com a ajuda por assunto | Menü mit Hilfe nach Thema | Menu with help by topic | Menú con ayuda por tema
+pagina-de-servico.jpg | Uma página de serviço | Eine Leistungsseite | A service page | Una página de servicio
