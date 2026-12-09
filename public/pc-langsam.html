@@ -51,10 +51,24 @@ summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0}
 footer{max-width:820px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:.92rem}
 footer a{color:var(--muted)}
 .wabar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(244,248,251,.96);backdrop-filter:blur(8px);border-top:1px solid var(--mist);padding:10px 16px;display:flex;justify-content:center}
-.wabar .btn{width:100%;max-width:520px;justify-content:center;box-shadow:0 4px 14px rgba(14,122,82,.28)}</style>
+.wabar .btn{width:100%;max-width:520px;justify-content:center;box-shadow:0 4px 14px rgba(14,122,82,.28)}/*menu-css*/
+.menu{background:#fff;border-bottom:1px solid var(--mist)}
+.menu-in{max-width:var(--mw,1120px);margin:0 auto;padding:10px 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.menu-in::-webkit-scrollbar{display:none}
+.menu a{flex:none;text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;border:1.5px solid var(--mist);background:var(--paper);border-radius:999px;padding:8px 15px;white-space:nowrap}
+.menu a:hover{border-color:var(--blue)}
+.menu a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:22px}
+.hub{display:block;background:#fff;border:1.5px solid var(--mist);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.hub:hover{border-color:var(--blue)}
+.hub b{display:block;font-weight:620;font-size:1.05rem;margin-bottom:4px;color:var(--navy)}
+.hub span{color:var(--muted);font-size:.97rem}
+/*menu-css-end*/
+</style>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="/"><img src="/assets/logo-mark.png" alt="" width="30" height="34"><b>BlueMaia</b></a><a class="lg" href="/pt/computador-lento" hreflang="pt" lang="pt">Português</a></div></header>
+<!--menu:start--><nav class="menu" aria-label="Menu" style="--mw:820px"><div class="menu-in"><a href="/">Startseite</a><a href="/computerhilfe-luzern">Computerhilfe</a><a href="/pc-langsam" aria-current="page">PC langsam</a><a href="/wlan-drucker">WLAN &amp; Drucker</a><a href="/betrug-schutz">Betrugsschutz</a><a href="/website-verein">Websites</a><a href="/rechnungen-selbststaendige">Rechnungen</a><a href="/pc-nach-mass">PC nach Mass</a><a href="/#precos">Preise</a><a href="/#contacto">Kontakt</a></div></nav><script>(function(){var a=document.querySelector(".menu [aria-current]");if(a)a.parentNode.scrollLeft=a.offsetLeft-24})()</script><!--menu:end-->
 <main>
 <h1>PC oder Laptop langsam? Viren? Hilfe in Luzern</h1>
 <p class="lead">Ein Computer, der von Jahr zu Jahr langsamer wird, ist meistens kein Fall für ein neues Gerät. Oft helfen Aufräumen, Updates und das Entfernen unerwünschter Programme. Ich schaue es mir an und sage Ihnen ehrlich, was sich lohnt.</p>

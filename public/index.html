@@ -243,6 +243,19 @@ footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 footer h3{font-size:.95rem;color:var(--ink);margin:0 0 6px;font-weight:600}
 footer p{margin:0 0 6px}
 @media (max-width:760px){footer .cols{grid-template-columns:1fr}}
+/*menu-css*/
+.menu{background:#fff;border-bottom:1px solid var(--mist)}
+.menu-in{max-width:var(--mw,1120px);margin:0 auto;padding:10px 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.menu-in::-webkit-scrollbar{display:none}
+.menu a{flex:none;text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;border:1.5px solid var(--mist);background:var(--paper);border-radius:999px;padding:8px 15px;white-space:nowrap}
+.menu a:hover{border-color:var(--blue)}
+.menu a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:22px}
+.hub{display:block;background:#fff;border:1.5px solid var(--mist);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.hub:hover{border-color:var(--blue)}
+.hub b{display:block;font-weight:620;font-size:1.05rem;margin-bottom:4px;color:var(--navy)}
+.hub span{color:var(--muted);font-size:.97rem}
+/*menu-css-end*/
 </style>
 </head>
 <body>
@@ -264,6 +277,7 @@ footer p{margin:0 0 6px}
     </a>
   </div>
 </header>
+<!--menu:start--><nav class="menu" aria-label="Menu"><div class="menu-in" lang="pt"><a href="#top">Início</a><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a><a href="/pt/computador-lento">Computador lento</a><a href="/pt/wifi-impressora">Wi-Fi e impressora</a><a href="/pt/burlas-internet">Burlas na internet</a><a href="/pt/site-associacoes">Sites</a><a href="/pt/faturacao-independentes">Faturas</a><a href="/pt/computador-por-medida">PC à medida</a><a href="#precos">Preços</a><a href="#contacto">Contacto</a></div><div class="menu-in" lang="de"><a href="#top">Startseite</a><a href="/computerhilfe-luzern">Computerhilfe</a><a href="/pc-langsam">PC langsam</a><a href="/wlan-drucker">WLAN &amp; Drucker</a><a href="/betrug-schutz">Betrugsschutz</a><a href="/website-verein">Websites</a><a href="/rechnungen-selbststaendige">Rechnungen</a><a href="/pc-nach-mass">PC nach Mass</a><a href="#precos">Preise</a><a href="#contacto">Kontakt</a></div><div class="menu-in" lang="en"><a href="#servicos">Services</a><a href="#precos">Prices</a><a href="#connect">BlueMaia Connect</a><a href="#avaliacoes">Reviews</a><a href="#contacto">Contact</a></div><div class="menu-in" lang="es"><a href="#servicos">Servicios</a><a href="#precos">Precios</a><a href="#connect">BlueMaia Connect</a><a href="#avaliacoes">Opiniones</a><a href="#contacto">Contacto</a></div></nav><!--menu:end-->
 
 <main id="top">
   <div class="wrap hero">
@@ -348,6 +362,7 @@ footer p{margin:0 0 6px}
     </div>
   </section>
 
+  <!--hubs:start--><section id="assuntos" lang="pt"><div class="wrap"><h2>Ajuda por assunto</h2><p class="intro">Escolha o assunto. Cada página explica como posso ajudar.</p><div class="hubs"><a class="hub" href="pt/ajuda-informatica-lucerna"><b>Ajuda informática</b><span>Em português, em sua casa ou à distância.</span></a><a class="hub" href="pt/computador-lento"><b>Computador lento</b><span>O que pode verificar e o que posso fazer.</span></a><a class="hub" href="pt/wifi-impressora"><b>Wi-Fi e impressora</b><span>Configurar router, impressora e aparelhos novos.</span></a><a class="hub" href="pt/burlas-internet"><b>Burlas na internet</b><span>Reconhecer SMS, emails e chamadas falsas.</span></a><a class="hub" href="pt/site-associacoes"><b>Sites</b><span>Páginas simples para pequenas empresas e associações.</span></a><a class="hub" href="pt/faturacao-independentes"><b>Faturas</b><span>Faturas e orçamentos para independentes, configurados e explicados.</span></a><a class="hub" href="pt/computador-por-medida"><b>PC à medida</b><span>Construído de raiz, conforme o que precisa.</span></a></div></div></section><section id="assuntos-de" lang="de"><div class="wrap"><h2>Hilfe nach Thema</h2><p class="intro">Wählen Sie, worum es geht. Jede Seite erklärt, wie ich helfe.</p><div class="hubs"><a class="hub" href="computerhilfe-luzern"><b>Computerhilfe</b><span>Hilfe zu Hause oder per Fernwartung, auf Deutsch und Portugiesisch.</span></a><a class="hub" href="pc-langsam"><b>PC langsam</b><span>Was Sie prüfen können und was ich tun kann.</span></a><a class="hub" href="wlan-drucker"><b>WLAN &amp; Drucker</b><span>Router, Drucker und neue Geräte einrichten.</span></a><a class="hub" href="betrug-schutz"><b>Betrugsschutz</b><span>Falsche SMS, E-Mails und Anrufe erkennen.</span></a><a class="hub" href="website-verein"><b>Websites</b><span>Einfache Seiten für kleine Firmen und Vereine.</span></a><a class="hub" href="rechnungen-selbststaendige"><b>Rechnungen</b><span>Rechnungen und Offerten für Selbstständige, eingerichtet und erklärt.</span></a><a class="hub" href="pc-nach-mass"><b>PC nach Mass</b><span>Von Grund auf gebaut, nach Ihren Wünschen.</span></a></div></div></section><!--hubs:end-->
   <section class="prices" id="precos">
     <div class="wrap">
       <h2><span lang="pt">Preços</span><span lang="de">Preise</span><span lang="en">Prices</span><span lang="es">Precios</span></h2>

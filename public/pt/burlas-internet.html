@@ -51,10 +51,24 @@ summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0}
 footer{max-width:820px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);font-size:.92rem}
 footer a{color:var(--muted)}
 .wabar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(244,248,251,.96);backdrop-filter:blur(8px);border-top:1px solid var(--mist);padding:10px 16px;display:flex;justify-content:center}
-.wabar .btn{width:100%;max-width:520px;justify-content:center;box-shadow:0 4px 14px rgba(14,122,82,.28)}</style>
+.wabar .btn{width:100%;max-width:520px;justify-content:center;box-shadow:0 4px 14px rgba(14,122,82,.28)}/*menu-css*/
+.menu{background:#fff;border-bottom:1px solid var(--mist)}
+.menu-in{max-width:var(--mw,1120px);margin:0 auto;padding:10px 20px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.menu-in::-webkit-scrollbar{display:none}
+.menu a{flex:none;text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;border:1.5px solid var(--mist);background:var(--paper);border-radius:999px;padding:8px 15px;white-space:nowrap}
+.menu a:hover{border-color:var(--blue)}
+.menu a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:22px}
+.hub{display:block;background:#fff;border:1.5px solid var(--mist);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink)}
+.hub:hover{border-color:var(--blue)}
+.hub b{display:block;font-weight:620;font-size:1.05rem;margin-bottom:4px;color:var(--navy)}
+.hub span{color:var(--muted);font-size:.97rem}
+/*menu-css-end*/
+</style>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="/"><img src="/assets/logo-mark.png" alt="" width="30" height="34"><b>BlueMaia</b></a><a class="lg" href="/betrug-schutz" hreflang="de" lang="de">Deutsch</a></div></header>
+<!--menu:start--><nav class="menu" aria-label="Menu" style="--mw:820px"><div class="menu-in"><a href="/">Início</a><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a><a href="/pt/computador-lento">Computador lento</a><a href="/pt/wifi-impressora">Wi-Fi e impressora</a><a href="/pt/burlas-internet" aria-current="page">Burlas na internet</a><a href="/pt/site-associacoes">Sites</a><a href="/pt/faturacao-independentes">Faturas</a><a href="/pt/computador-por-medida">PC à medida</a><a href="/#precos">Preços</a><a href="/#contacto">Contacto</a></div></nav><script>(function(){var a=document.querySelector(".menu [aria-current]");if(a)a.parentNode.scrollLeft=a.offsetLeft-24})()</script><!--menu:end-->
 <main>
 <h1>Proteção contra burlas na internet: reconhecer SMS, emails e chamadas falsas</h1>
 <p class="lead">Os burlões apostam na pressa e no medo: «a sua encomenda está retida», «o banco detetou um problema», «o seu neto está em apuros». Quem conhece os padrões não cai. Ajudo a verificar uma mensagem suspeita e mostro como se proteger.</p>
