@@ -18,7 +18,7 @@
 <meta property="og:description" content="Ajuda informática em Lucerna em português, alemão, inglês e espanhol. Computerhilfe in Luzern, auch per Fernwartung.">
 <meta property="og:image" content="https://bluemaia.ch/assets/logo-mark.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"BlueMaia Digital","url":"https://bluemaia.ch/","logo":"https://bluemaia.ch/assets/logo-mark.png","image":"https://bluemaia.ch/assets/logo-mark.png","email":"framaia@bluemaia.ch","telephone":"+41443048278","description":"IT-Service und Computerhilfe in Luzern auf Deutsch, Portugiesisch, Englisch und Spanisch.","address":{"@type":"PostalAddress","streetAddress":"Luzernerstrasse 69","postalCode":"6014","addressLocality":"Luzern","addressCountry":"CH"},"areaServed":{"@type":"City","name":"Luzern"},"knowsLanguage":["pt","de","en","es"],"priceRange":"CHF 15–129","founder":{"@type":"Person","name":"Francisco Maia"}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"BlueMaia Digital","url":"https://bluemaia.ch/","logo":"https://bluemaia.ch/assets/logo-mark.png","image":"https://bluemaia.ch/assets/logo-mark.png","email":"framaia@bluemaia.ch","description":"IT-Service und Computerhilfe in Luzern auf Deutsch, Portugiesisch, Englisch und Spanisch.","address":{"@type":"PostalAddress","streetAddress":"Luzernerstrasse 69","postalCode":"6014","addressLocality":"Luzern","addressCountry":"CH"},"areaServed":{"@type":"City","name":"Luzern"},"knowsLanguage":["pt","de","en","es"],"priceRange":"CHF 15–129","founder":{"@type":"Person","name":"Francisco Maia"}}
 </script>
 
 <style>
@@ -189,6 +189,25 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.15;letter-spacing:-.02em;fon
 .survey h2{font-size:1.3rem;margin:0 0 4px}
 .survey p{margin:0;color:var(--muted);max-width:60ch}
 
+/* sobre, galeria, assinatura */
+.hand,.hi,.sign{font-family:"Segoe Script","Bradley Hand","Marker Felt","Chalkboard SE","Comic Sans MS",cursive}
+.hi{font-size:1.35rem;color:var(--blue);margin:0 0 4px;transform:rotate(-2deg);transform-origin:left;display:inline-block}
+.polaroid{position:relative;display:inline-block;background:#fff;padding:10px 10px 6px;border-radius:3px;box-shadow:0 14px 30px -14px rgba(11,58,99,.5);transform:rotate(-2.5deg);margin:6px 0 26px}
+.polaroid::before{content:"";position:absolute;left:50%;top:-12px;width:84px;height:24px;margin-left:-42px;background:rgba(18,123,179,.22);transform:rotate(3deg)}
+.me{display:block;width:170px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.polaroid .hand{display:block;text-align:center;color:var(--navy);font-size:.95rem;padding:8px 0 4px}
+.sign{font-size:1.7rem;color:var(--navy);margin:2px 0 0;transform:rotate(-3deg);transform-origin:left;display:inline-block}
+.contact .note{color:var(--muted);margin:0 0 16px;max-width:36ch}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:22px}
+.gal-i{margin:0;background:#fff;border:1px solid var(--mist);border-radius:16px;overflow:hidden}
+.gal-i img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;object-position:top;background:var(--paper)}
+.gal-i figcaption{padding:12px 16px;font-size:.95rem;color:var(--muted)}
+.gal-dlg{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:94vh}
+.gal-dlg::backdrop{background:rgba(11,58,99,.7)}
+.gal-dlg img{display:block;max-width:100%;max-height:90vh;border-radius:12px;background:#fff}
+.gal-dlg button{position:absolute;right:8px;top:8px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+footer .made{margin-top:24px;padding-top:16px;border-top:1px solid var(--mist);text-align:center}
+footer .made p{margin:0}
 /* sobre e contacto */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:56px}
 .contact dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:12px 20px}
@@ -277,15 +296,15 @@ footer p{margin:0 0 6px}
     </a>
   </div>
 </header>
-<!--menu:start--><nav class="menu" aria-label="Menu"><div class="menu-in" lang="pt"><a href="#top">Início</a><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a><a href="/pt/computador-lento">Computador lento</a><a href="/pt/wifi-impressora">Wi-Fi e impressora</a><a href="/pt/burlas-internet">Burlas na internet</a><a href="/pt/site-associacoes">Sites</a><a href="/pt/faturacao-independentes">Faturas</a><a href="/pt/computador-por-medida">PC à medida</a><a href="#precos">Preços</a><a href="#contacto">Contacto</a></div><div class="menu-in" lang="de"><a href="#top">Startseite</a><a href="/computerhilfe-luzern">Computerhilfe</a><a href="/pc-langsam">PC langsam</a><a href="/wlan-drucker">WLAN &amp; Drucker</a><a href="/betrug-schutz">Betrugsschutz</a><a href="/website-verein">Websites</a><a href="/rechnungen-selbststaendige">Rechnungen</a><a href="/pc-nach-mass">PC nach Mass</a><a href="#precos">Preise</a><a href="#contacto">Kontakt</a></div><div class="menu-in" lang="en"><a href="#servicos">Services</a><a href="#precos">Prices</a><a href="#connect">BlueMaia Connect</a><a href="#avaliacoes">Reviews</a><a href="#contacto">Contact</a></div><div class="menu-in" lang="es"><a href="#servicos">Servicios</a><a href="#precos">Precios</a><a href="#connect">BlueMaia Connect</a><a href="#avaliacoes">Opiniones</a><a href="#contacto">Contacto</a></div></nav><!--menu:end-->
+<!--menu:start--><nav class="menu" aria-label="Menu"><div class="menu-in" lang="pt"><a href="#top">Início</a><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a><a href="/pt/computador-lento">Computador lento</a><a href="/pt/wifi-impressora">Wi-Fi e impressora</a><a href="/pt/burlas-internet">Burlas na internet</a><a href="/pt/site-associacoes">Sites</a><a href="/pt/faturacao-independentes">Faturas</a><a href="/pt/computador-por-medida">PC à medida</a><a href="#precos">Preços</a><a href="#galeria">Galeria</a><a href="#contacto">Contacto</a></div><div class="menu-in" lang="de"><a href="#top">Startseite</a><a href="/computerhilfe-luzern">Computerhilfe</a><a href="/pc-langsam">PC langsam</a><a href="/wlan-drucker">WLAN &amp; Drucker</a><a href="/betrug-schutz">Betrugsschutz</a><a href="/website-verein">Websites</a><a href="/rechnungen-selbststaendige">Rechnungen</a><a href="/pc-nach-mass">PC nach Mass</a><a href="#precos">Preise</a><a href="#galeria">Galerie</a><a href="#contacto">Kontakt</a></div><div class="menu-in" lang="en"><a href="#servicos">Services</a><a href="#precos">Prices</a><a href="#galeria">Gallery</a><a href="#connect">BlueMaia Connect</a><a href="#avaliacoes">Reviews</a><a href="#contacto">Contact</a></div><div class="menu-in" lang="es"><a href="#servicos">Servicios</a><a href="#precos">Precios</a><a href="#galeria">Galería</a><a href="#connect">BlueMaia Connect</a><a href="#avaliacoes">Opiniones</a><a href="#contacto">Contacto</a></div></nav><!--menu:end-->
 
 <main id="top">
   <div class="wrap hero">
     <div>
-      <h1><span lang="pt">Ajuda com o computador, em português, aqui em Lucerna.</span><span lang="de">Computerhilfe in Luzern, in Ihrer Sprache.</span><span lang="en">Computer help in Lucerne, in your language.</span><span lang="es">Ayuda informática en Lucerna, en su idioma.</span></h1>
+      <p class="hi"><span lang="pt">Olá, sou o Francisco.</span><span lang="de">Hallo, ich bin Francisco.</span><span lang="en">Hi, I'm Francisco.</span><span lang="es">Hola, soy Francisco.</span></p>
+        <h1><span lang="pt">Ajuda com o computador, em português, aqui em Lucerna.</span><span lang="de">Computerhilfe in Luzern, in Ihrer Sprache.</span><span lang="en">Computer help in Lucerne, in your language.</span><span lang="es">Ayuda informática en Lucerna, en su idioma.</span></h1>
       <p class="lead">
-        <span lang="pt">Computador lento, vírus, Wi-Fi, impressora ou um aparelho novo para configurar? Explique-me o problema por WhatsApp. Sempre que possível resolvo à distância, só com a sua autorização. Se for preciso, vou a sua casa.</span>
-        <span lang="de">Langsamer Computer, Viren, WLAN, Drucker oder ein neues Gerät? Schreiben Sie mir per WhatsApp. Wenn möglich löse ich das Problem per Fernwartung, nur mit Ihrer Erlaubnis. Wenn nötig, komme ich zu Ihnen nach Hause.</span><span lang="en">Slow computer, viruses, Wi-Fi, printer or a new device to set up? Tell me about the problem on WhatsApp. Whenever possible I fix it remotely, only with your permission. If needed, I come to your home.</span><span lang="es">¿Ordenador lento, virus, wifi, impresora o un aparato nuevo que configurar? Cuénteme el problema por WhatsApp. Siempre que sea posible lo resuelvo a distancia, solo con su autorización. Si hace falta, voy a su casa.</span>
+        <span lang="pt">Computador lento, a impressora que não imprime, um telemóvel novo por configurar? Mande-me uma mensagem por WhatsApp e conte-me o que se passa. Quase sempre dá para resolver à distância, e só entro no seu computador se disser que sim. Se for preciso, vou a sua casa.</span><span lang="de">Der PC ist lahm, der Drucker druckt nicht, das neue Handy ist noch nicht eingerichtet? Schreiben Sie mir per WhatsApp, was los ist. Meistens lässt sich das aus der Ferne lösen, und in Ihren Computer schaue ich nur, wenn Sie es erlauben. Wenn es sein muss, komme ich zu Ihnen nach Hause.</span><span lang="en">Slow computer, a printer that won't print, a new phone still to set up? Message me on WhatsApp and tell me what's going on. Most of the time I can sort it out remotely, and I only get into your computer if you say yes. If needed, I come to your home.</span><span lang="es">¿El ordenador va lento, la impresora no imprime, el móvil nuevo sigue sin configurar? Escríbame por WhatsApp y cuénteme qué pasa. Casi siempre se arregla a distancia, y solo entro en su ordenador si usted me dice que sí. Si hace falta, voy a su casa.</span>
       </p>
       <div class="ctas">
         <a class="btn btn-wa js-wa" href="https://wa.me/41443048278">
@@ -310,7 +329,7 @@ footer p{margin:0 0 6px}
   <section id="como">
     <div class="wrap">
       <h2><span lang="pt">Como funciona</span><span lang="de">So funktioniert es</span><span lang="en">How it works</span><span lang="es">Cómo funciona</span></h2>
-      <p class="intro"><span lang="pt">Sem complicações e sem surpresas no preço.</span><span lang="de">Unkompliziert und ohne Überraschungen beim Preis.</span><span lang="en">Simple, with no surprises on the price.</span><span lang="es">Sin complicaciones y sin sorpresas en el precio.</span></p>
+      <p class="intro"><span lang="pt">Três passos, e o preço vem sempre antes da conta.</span><span lang="de">Drei Schritte, und der Preis steht schon vor der Rechnung fest.</span><span lang="en">Three steps, and you know the price before the bill.</span><span lang="es">Tres pasos, y el precio se sabe antes de la factura.</span></p>
       <ol class="steps">
         <li>
           <h3><span lang="pt">Conte-me o problema</span><span lang="de">Problem schildern</span><span lang="en">Tell me the problem</span><span lang="es">Cuénteme el problema</span></h3>
@@ -362,7 +381,7 @@ footer p{margin:0 0 6px}
     </div>
   </section>
 
-  <!--hubs:start--><section id="assuntos" lang="pt"><div class="wrap"><h2>Ajuda por assunto</h2><p class="intro">Escolha o assunto. Cada página explica como posso ajudar.</p><div class="hubs"><a class="hub" href="pt/ajuda-informatica-lucerna"><b>Ajuda informática</b><span>Em português, em sua casa ou à distância.</span></a><a class="hub" href="pt/computador-lento"><b>Computador lento</b><span>O que pode verificar e o que posso fazer.</span></a><a class="hub" href="pt/wifi-impressora"><b>Wi-Fi e impressora</b><span>Configurar router, impressora e aparelhos novos.</span></a><a class="hub" href="pt/burlas-internet"><b>Burlas na internet</b><span>Reconhecer SMS, emails e chamadas falsas.</span></a><a class="hub" href="pt/site-associacoes"><b>Sites</b><span>Páginas simples para pequenas empresas e associações.</span></a><a class="hub" href="pt/faturacao-independentes"><b>Faturas</b><span>Faturas e orçamentos para independentes, configurados e explicados.</span></a><a class="hub" href="pt/computador-por-medida"><b>PC à medida</b><span>Construído de raiz, conforme o que precisa.</span></a></div></div></section><section id="assuntos-de" lang="de"><div class="wrap"><h2>Hilfe nach Thema</h2><p class="intro">Wählen Sie, worum es geht. Jede Seite erklärt, wie ich helfe.</p><div class="hubs"><a class="hub" href="computerhilfe-luzern"><b>Computerhilfe</b><span>Hilfe zu Hause oder per Fernwartung, auf Deutsch und Portugiesisch.</span></a><a class="hub" href="pc-langsam"><b>PC langsam</b><span>Was Sie prüfen können und was ich tun kann.</span></a><a class="hub" href="wlan-drucker"><b>WLAN &amp; Drucker</b><span>Router, Drucker und neue Geräte einrichten.</span></a><a class="hub" href="betrug-schutz"><b>Betrugsschutz</b><span>Falsche SMS, E-Mails und Anrufe erkennen.</span></a><a class="hub" href="website-verein"><b>Websites</b><span>Einfache Seiten für kleine Firmen und Vereine.</span></a><a class="hub" href="rechnungen-selbststaendige"><b>Rechnungen</b><span>Rechnungen und Offerten für Selbstständige, eingerichtet und erklärt.</span></a><a class="hub" href="pc-nach-mass"><b>PC nach Mass</b><span>Von Grund auf gebaut, nach Ihren Wünschen.</span></a></div></div></section><!--hubs:end-->
+  <!--hubs:start--><section id="assuntos" lang="pt"><div class="wrap"><h2>Ajuda por assunto</h2><p class="intro">Escolha o que mais se parece com o seu problema.</p><div class="hubs"><a class="hub" href="pt/ajuda-informatica-lucerna"><b>Ajuda informática</b><span>Em português, em sua casa ou à distância.</span></a><a class="hub" href="pt/computador-lento"><b>Computador lento</b><span>O que pode verificar e o que posso fazer.</span></a><a class="hub" href="pt/wifi-impressora"><b>Wi-Fi e impressora</b><span>Configurar router, impressora e aparelhos novos.</span></a><a class="hub" href="pt/burlas-internet"><b>Burlas na internet</b><span>Reconhecer SMS, emails e chamadas falsas.</span></a><a class="hub" href="pt/site-associacoes"><b>Sites</b><span>Páginas simples para pequenas empresas e associações.</span></a><a class="hub" href="pt/faturacao-independentes"><b>Faturas</b><span>Faturas e orçamentos para independentes, configurados e explicados.</span></a><a class="hub" href="pt/computador-por-medida"><b>PC à medida</b><span>Construído de raiz, conforme o que precisa.</span></a></div></div></section><section id="assuntos-de" lang="de"><div class="wrap"><h2>Hilfe nach Thema</h2><p class="intro">Suchen Sie das aus, was Ihrem Problem am nächsten kommt.</p><div class="hubs"><a class="hub" href="computerhilfe-luzern"><b>Computerhilfe</b><span>Hilfe zu Hause oder per Fernwartung, auf Deutsch und Portugiesisch.</span></a><a class="hub" href="pc-langsam"><b>PC langsam</b><span>Was Sie prüfen können und was ich tun kann.</span></a><a class="hub" href="wlan-drucker"><b>WLAN &amp; Drucker</b><span>Router, Drucker und neue Geräte einrichten.</span></a><a class="hub" href="betrug-schutz"><b>Betrugsschutz</b><span>Falsche SMS, E-Mails und Anrufe erkennen.</span></a><a class="hub" href="website-verein"><b>Websites</b><span>Einfache Seiten für kleine Firmen und Vereine.</span></a><a class="hub" href="rechnungen-selbststaendige"><b>Rechnungen</b><span>Rechnungen und Offerten für Selbstständige, eingerichtet und erklärt.</span></a><a class="hub" href="pc-nach-mass"><b>PC nach Mass</b><span>Von Grund auf gebaut, nach Ihren Wünschen.</span></a></div></div></section><!--hubs:end-->
   <section class="prices" id="precos">
     <div class="wrap">
       <h2><span lang="pt">Preços</span><span lang="de">Preise</span><span lang="en">Prices</span><span lang="es">Precios</span></h2>
@@ -441,16 +460,28 @@ footer p{margin:0 0 6px}
     </div>
   </section>
 
+  <section id="galeria">
+    <div class="wrap">
+      <h2><span lang="pt">Galeria</span><span lang="de">Galerie</span><span lang="en">Gallery</span><span lang="es">Galería</span></h2>
+      <p class="intro"><span lang="pt">Como o site se vê no computador e no telemóvel.</span><span lang="de">So sieht die Website am Computer und auf dem Handy aus.</span><span lang="en">How the website looks on a computer and on a phone.</span><span lang="es">Así se ve el sitio en el ordenador y en el móvil.</span></p>
+      <div class="gal"><figure class="gal-i"><a href="assets/galeria/site-inicio.jpg" class="gal-a"><img src="assets/galeria/site-inicio-t.jpg" alt="Página inicial do site" loading="lazy" width="640" height="400"></a><figcaption><span lang="pt">Página inicial do site</span><span lang="de">Startseite der Website</span><span lang="en">The website home page</span><span lang="es">Página de inicio del sitio</span></figcaption></figure><figure class="gal-i"><a href="assets/galeria/site-telemovel.jpg" class="gal-a"><img src="assets/galeria/site-telemovel-t.jpg" alt="O site no telemóvel" loading="lazy" width="640" height="400"></a><figcaption><span lang="pt">O site no telemóvel</span><span lang="de">Die Website auf dem Handy</span><span lang="en">The website on a phone</span><span lang="es">El sitio en el móvil</span></figcaption></figure><figure class="gal-i"><a href="assets/galeria/site-menu.jpg" class="gal-a"><img src="assets/galeria/site-menu-t.jpg" alt="Menu com a ajuda por assunto" loading="lazy" width="640" height="400"></a><figcaption><span lang="pt">Menu com a ajuda por assunto</span><span lang="de">Menü mit Hilfe nach Thema</span><span lang="en">Menu with help by topic</span><span lang="es">Menú con ayuda por tema</span></figcaption></figure><figure class="gal-i"><a href="assets/galeria/site-servico.jpg" class="gal-a"><img src="assets/galeria/site-servico-t.jpg" alt="Uma página de serviço" loading="lazy" width="640" height="400"></a><figcaption><span lang="pt">Uma página de serviço</span><span lang="de">Eine Leistungsseite</span><span lang="en">A service page</span><span lang="es">Una página de servicio</span></figcaption></figure></div>
+    </div>
+    <dialog class="gal-dlg" id="galDlg"><form method="dialog"><button aria-label="Fechar / Schliessen / Close">×</button></form><img alt=""></dialog>
+  </section>
+
   <section id="contacto">
     <div class="wrap duo">
       <div>
+        <div class="polaroid"><img class="me" src="assets/francisco.jpg" width="300" height="375" alt="Francisco Maia" loading="lazy"><span class="hand">Francisco, Luzern</span></div>
         <h2>Francisco Maia</h2>
-        <p><span lang="pt">Ajudo particulares e pequenas empresas da região com os seus computadores. Falo português, alemão, inglês e espanhol e explico tudo sem palavras difíceis.</span><span lang="de">Ich helfe Privatpersonen und kleinen Firmen in der Region bei Computerproblemen. Ich spreche Deutsch, Portugiesisch, Englisch und Spanisch und erkläre alles ohne Fachchinesisch.</span><span lang="en">I help individuals and small businesses in the region with their computers. I speak English, German, Portuguese and Spanish and explain everything without jargon.</span><span lang="es">Ayudo a particulares y pequeñas empresas de la región con sus ordenadores. Hablo español, portugués, alemán e inglés y lo explico todo sin palabras difíciles.</span></p>
+        <p><span lang="pt">Sou o Francisco, português a viver em Luzern. Quando me escreve, é comigo que fala, não com uma central de atendimento. Falo português, alemão, inglês e espanhol, explico as coisas devagar e sem palavras difíceis, e digo-lhe o preço antes de mexer em seja o que for.</span><span lang="de">Ich bin Francisco, Portugiese und wohne in Luzern. Wenn Sie mir schreiben, antworte ich selbst, kein Callcenter. Ich spreche Deutsch, Portugiesisch, Englisch und Spanisch, erkläre alles langsam und ohne Fachchinesisch, und den Preis nenne ich Ihnen, bevor ich irgendetwas anfasse.</span><span lang="en">I'm Francisco, Portuguese and living in Lucerne. When you write to me, you get me, not a call centre. I speak English, German, Portuguese and Spanish, explain things slowly and without jargon, and tell you the price before I touch anything.</span><span lang="es">Soy Francisco, portugués y vivo en Lucerna. Cuando me escribe, habla conmigo, no con un centro de atención. Hablo español, portugués, alemán e inglés, explico las cosas despacio y sin palabras difíciles, y le digo el precio antes de tocar nada.</span></p>
+        <p class="sign">Francisco</p>
       </div>
       <div class="contact">
         <h2><span lang="pt">Contacto</span><span lang="de">Kontakt</span><span lang="en">Contact</span><span lang="es">Contacto</span></h2>
+        <p class="note"><span lang="pt">Uma frase chega. Escreva como falaria com um vizinho.</span><span lang="de">Ein Satz genügt. Schreiben Sie, wie Sie es einem Nachbarn erzählen würden.</span><span lang="en">One sentence is enough. Write the way you'd tell a neighbour.</span><span lang="es">Basta una frase. Escriba como se lo contaría a un vecino.</span></p>
         <dl>
-          <dt>WhatsApp</dt><dd><a class="js-wa" href="https://wa.me/41443048278">+41 44 304 82 78</a></dd>
+          <dt>WhatsApp</dt><dd><a class="btn btn-wa js-wa" href="https://wa.me/41443048278"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></dd>
           <dt>E-mail</dt><dd><a href="mailto:framaia@bluemaia.ch">framaia@bluemaia.ch</a></dd>
           <dt><span lang="pt">Zona</span><span lang="de">Region</span><span lang="en">Area</span><span lang="es">Zona</span></dt><dd><span lang="pt">Lucerna e arredores</span><span lang="de">Luzern und Umgebung</span><span lang="en">Lucerne and surroundings</span><span lang="es">Lucerna y alrededores</span></dd>
         </dl>
@@ -464,7 +495,7 @@ footer p{margin:0 0 6px}
     <div>
       <h3>Impressum</h3>
       <p>BlueMaia Digital, Francisco Maia<br>Luzernerstrasse 69<br>6014 Luzern, <span lang="pt">Suíça</span><span lang="de">Schweiz</span><span lang="en">Switzerland</span><span lang="es">Suiza</span></p>
-      <p>framaia@bluemaia.ch, +41 44 304 82 78</p>
+      <p>framaia@bluemaia.ch</p>
       <p><a href="ajuda.html"><span lang="pt">Ajuda remota</span><span lang="de">Fernhilfe</span><span lang="en">Remote help</span><span lang="es">Ayuda remota</span></a> · <a href="agb.html"><span lang="pt">Condições gerais (AGB)</span><span lang="de">AGB</span><span lang="en">Terms and conditions (AGB)</span><span lang="es">Condiciones generales (AGB)</span></a></p>
       <p class="seo-links"><span lang="pt"><a href="pt/ajuda-informatica-lucerna">Ajuda informática em Lucerna</a> · <a href="pt/computador-lento">Computador lento</a> · <a href="pt/wifi-impressora">Wi-Fi e impressora</a> · <a href="pt/burlas-internet">Burlas na internet</a> · <a href="pt/site-associacoes">Sites</a> · <a href="pt/faturacao-independentes">Faturas para independentes</a> · <a href="pt/computador-por-medida">Computador à medida</a></span><span lang="de"><a href="computerhilfe-luzern">Computerhilfe in Luzern</a> · <a href="pc-langsam">PC langsam</a> · <a href="wlan-drucker">WLAN und Drucker</a> · <a href="betrug-schutz">Schutz vor Betrug</a> · <a href="website-verein">Websites</a> · <a href="rechnungen-selbststaendige">Rechnungen für Selbstständige</a> · <a href="pc-nach-mass">Computer nach Mass</a></span></p>
     </div>
@@ -473,6 +504,7 @@ footer p{margin:0 0 6px}
       <p><span lang="pt">Os seus dados só são usados para responder ao seu pedido. O acesso remoto só acontece com a sua autorização. Este site não usa cookies nem ferramentas de rastreamento. O questionário é feito no Google Forms. As avaliações ficam guardadas no nosso próprio servidor na Suíça; só publicamos o nome, a localidade e o texto que indicar, depois de verificados. Para apagar a sua avaliação, basta um e-mail.</span><span lang="de">Ihre Daten werden nur zur Bearbeitung Ihrer Anfrage verwendet. Fernwartung erfolgt nur mit Ihrer Erlaubnis. Diese Website verwendet keine Cookies und kein Tracking. Die Umfrage läuft über Google Forms. Bewertungen werden auf unserem eigenen Server in der Schweiz gespeichert; veröffentlicht werden nach einer Prüfung nur Name, Ort und Text, die Sie angeben. Für eine Löschung genügt eine E-Mail.</span><span lang="en">Your data is only used to respond to your request. Remote access only happens with your permission. This website uses no cookies or tracking tools. The survey runs on Google Forms. Reviews are stored on our own server in Switzerland; only the name, town and text you provide are published, after checking. To delete your review, just send an email.</span><span lang="es">Sus datos solo se usan para responder a su solicitud. El acceso remoto solo se realiza con su autorización. Este sitio web no usa cookies ni herramientas de seguimiento. El cuestionario funciona con Google Forms. Las opiniones se guardan en nuestro propio servidor en Suiza; solo publicamos el nombre, la localidad y el texto que indique, tras revisarlos. Para borrar su opinión, basta con un correo.</span></p>
     </div>
   </div>
+<div class="wrap made"><p><span lang="pt">Site feito em Luzern pela <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span><span lang="de">Gemacht in Luzern von <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span><span lang="en">Made in Lucerne by <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span><span lang="es">Hecho en Lucerna por <a href="https://bluemaia.ch">BlueMaia Digital®</a>.</span></p></div>
 </footer>
 
 <script>
@@ -586,6 +618,11 @@ footer p{margin:0 0 6px}
       .catch(function(){status(t('err'),'err')}).then(function(){send.disabled=false});
   };
 })();
+</script>
+<script>
+(function(){var d=document.getElementById('galDlg');if(!d||!d.showModal)return;var im=d.querySelector('img');
+document.querySelectorAll('.gal-a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;d.showModal()})});
+d.addEventListener('click',function(e){if(e.target===d||e.target===im)d.close()})})();
 </script>
 </body>
 </html>
