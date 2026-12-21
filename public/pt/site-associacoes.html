@@ -52,23 +52,55 @@ footer{max-width:820px;margin:0 auto;padding:10px 20px 40px;color:var(--muted);f
 footer a{color:var(--muted)}
 .wabar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:rgba(244,248,251,.96);backdrop-filter:blur(8px);border-top:1px solid var(--mist);padding:10px 16px;display:flex;justify-content:center}
 .wabar .btn{width:100%;max-width:520px;justify-content:center;box-shadow:0 4px 14px rgba(14,122,82,.28)}/*menu-css*/
-.menu{background:#fff;border-bottom:1px solid var(--mist)}
-.menu-in{max-width:var(--mw,1120px);margin:0 auto;padding:10px 20px;display:flex;flex-wrap:wrap;gap:8px}
-.menu a{flex:none;text-decoration:none;color:var(--navy);font-weight:600;font-size:.95rem;border:1.5px solid var(--mist);background:var(--paper);border-radius:999px;padding:7px 14px;white-space:nowrap}
-.menu a:hover{border-color:var(--blue)}
-@media(max-width:600px){.menu-in{gap:6px;padding:8px 14px}.menu a{font-size:.85rem;padding:5px 11px}}
-.menu a[aria-current]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.hubs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:22px}
-.hub{display:block;background:#fff;border:1.5px solid var(--mist);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--ink)}
-.hub:hover{border-color:var(--blue)}
-.hub b{display:block;font-weight:620;font-size:1.05rem;margin-bottom:4px;color:var(--navy)}
-.hub span{color:var(--muted);font-size:.97rem}
+.menu{background:#fff;border-bottom:1px solid var(--mist);position:relative;z-index:9}
+.menu-in{max-width:var(--mw,1120px);margin:0 auto;padding:0 20px;position:relative}
+.menu .mn{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}
+.menu .mn>li{position:relative}
+.menu .mn a,.menu .ddb{display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:560;font-size:.98rem;color:var(--navy);background:none;border:0;border-bottom:3px solid transparent;padding:13px 14px 10px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.menu .mn a:hover,.menu .ddb:hover,.menu .dd.open .ddb{border-bottom-color:var(--sky);color:var(--ink)}
+.menu .mn a[aria-current],.menu .ddb[data-on]{border-bottom-color:var(--blue);color:var(--ink);font-weight:650}
+.menu .chev{width:14px;height:14px;transition:transform .2s}
+.menu .dd.open .chev{transform:rotate(180deg)}
+.menu .sub{list-style:none;margin:0;padding:8px;position:absolute;left:0;top:100%;min-width:250px;background:#fff;border:1px solid var(--mist);border-radius:14px;box-shadow:0 18px 40px -18px rgba(11,58,99,.35);display:none}
+.menu .dd.open .sub{display:block}
+@media(hover:hover) and (min-width:761px){.menu .dd:hover .sub{display:block}.menu .dd:hover .chev{transform:rotate(180deg)}}
+.menu .sub a{display:block;border:0;border-radius:9px;padding:9px 12px;font-weight:500;width:100%}
+.menu .sub a:hover,.menu .sub a[aria-current]{background:var(--paper);color:var(--ink)}
+.menu .burger{display:none;align-items:center;gap:10px;font:inherit;font-weight:600;color:var(--navy);background:none;border:0;padding:11px 0;cursor:pointer}
+.menu .burger b{font-weight:600}
+@media(max-width:760px){
+ .menu .burger{display:flex;flex-wrap:wrap;width:100%}
+ .menu .burger::before{content:"";width:22px;height:2.5px;background:var(--navy);border-radius:2px;box-shadow:0 7px 0 var(--navy),0 -7px 0 var(--navy);margin:0 4px 0 0}
+ .menu .mn{display:none;flex-direction:column;gap:0;padding:0 0 10px}
+ .menu .menu-in.open .mn{display:flex}
+ .menu .mn a,.menu .ddb{width:100%;justify-content:space-between;border-bottom:1px solid var(--mist);padding:13px 4px}
+ .menu .mn a[aria-current],.menu .ddb[data-on]{border-bottom-color:var(--mist);color:var(--blue)}
+ .menu .sub{position:static;display:none;box-shadow:none;border:0;border-left:3px solid var(--mist);border-radius:0;margin:0 0 6px 6px;padding:2px 0 2px 8px;min-width:0}
+ .menu .dd.open .sub{display:block}
+}
+.hero p.lead2{margin-top:-14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.chips a{text-decoration:none;color:var(--navy);font-weight:560;font-size:.92rem;border:1.5px solid var(--mist);background:#fff;border-radius:999px;padding:6px 13px}
+.chips a:hover{border-color:var(--blue)}
+.chips small{width:100%;color:var(--muted);font-size:.85rem}
+.dev-sup{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.dev-sup>div>h3.cat{font-size:1.5rem;font-weight:620;color:var(--navy);margin:0;padding:0 0 12px;border-bottom:3px solid var(--blue);letter-spacing:-.01em}
+.dev-sup>div>h3.cat small{display:block;font-size:.95rem;font-weight:400;color:var(--muted);letter-spacing:0;margin-top:2px}
+.dev-sup .svc{display:block}
+.dev-sup .svc>div{padding:22px 0}
+@media(max-width:860px){.dev-sup{grid-template-columns:1fr;gap:32px}}
+.pgroup{margin:0 0 44px}
+.pg-title{font-size:1.5rem;font-weight:620;color:var(--navy);margin:0 0 18px;padding-bottom:10px;border-bottom:3px solid var(--blue);letter-spacing:-.01em}
+.pg2{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px;align-items:start}
+.pg2 .pcol{grid-column:auto!important;grid-row:auto!important;margin:0 0 28px}
+.pg2 .pcol:last-child{margin-bottom:0}
+@media(max-width:820px){.pg2{grid-template-columns:1fr}}
 /*menu-css-end*/
 </style>
 </head>
 <body>
 <header><div class="bar"><a class="brand" href="/"><img src="/assets/logo-mark.png" alt="" width="30" height="34"><b>BlueMaia</b></a><a class="lg" href="/website-verein" hreflang="de" lang="de">Deutsch</a></div></header>
-<!--menu:start--><nav class="menu" aria-label="Menu" style="--mw:820px"><div class="menu-in"><a href="/">Início</a><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a><a href="/pt/computador-lento">Computador lento</a><a href="/pt/wifi-impressora">Wi-Fi e impressora</a><a href="/pt/burlas-internet">Burlas na internet</a><a href="/pt/site-associacoes" aria-current="page">Sites</a><a href="/pt/faturacao-independentes">Faturas</a><a href="/pt/computador-por-medida">PC à medida</a><a href="/#precos">Preços</a><a href="/galeria">Galeria</a><a href="/#contacto">Contacto</a></div></nav><script>(function(){var a=document.querySelector(".menu [aria-current]");if(a)a.parentNode.scrollLeft=a.offsetLeft-24})()</script><!--menu:end-->
+<!--menu:start--><nav class="menu" aria-label="Menu" style="--mw:820px"><div class="menu-in"><button type="button" class="burger" aria-expanded="false" aria-label="Menu"><b>Menu</b></button><ul class="mn"><li><a href="/">Início</a></li><li class="dd"><button type="button" class="ddb" aria-expanded="false" data-on="1">Ajuda <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><ul class="sub"><li><a href="/pt/ajuda-informatica-lucerna">Ajuda informática</a></li><li><a href="/pt/computador-lento">Computador lento</a></li><li><a href="/pt/wifi-impressora">Wi-Fi e impressora</a></li><li><a href="/pt/burlas-internet">Burlas na internet</a></li><li><a href="/pt/site-associacoes" aria-current="page">Sites</a></li><li><a href="/pt/faturacao-independentes">Faturas</a></li><li><a href="/pt/computador-por-medida">PC à medida</a></li></ul></li><li><a href="/#precos">Preços</a></li><li><a href="/galeria">Galeria</a></li><li><a href="/#contacto">Contacto</a></li></ul></div></nav><!--menu:end-->
 <main>
 <h1>Site para pequenas empresas e associações em Lucerna</h1>
 <p class="lead">Quem não o conhece procura-o primeiro na internet. Para isso não é preciso uma agência grande: uma página simples e rápida, com o que oferece e como o contactar, costuma chegar. Faço-a de maneira a que depois perceba como funciona.</p>
@@ -82,4 +114,5 @@ footer a{color:var(--muted)}
 </main>
 <footer><p>BlueMaia Digital, Francisco Maia · Luzernerstrasse 69 · 6014 Luzern · <a href="mailto:framaia@bluemaia.ch">framaia@bluemaia.ch</a></p><p><a href="/?lang=pt">Início</a> · <a href="/#contacto">Contacto e dados legais</a> · <a href="/agb.html">Condições gerais (AGB)</a></p><p>Este site não usa cookies nem ferramentas de rastreamento. Lucerna e arredores. Site feito em Luzern pela BlueMaia Digital®.</p></footer>
 <div class="wabar"><a class="btn" href="https://wa.me/41443048278?text=Ol%C3%A1%20Francisco%2C%20tenho%20interesse%20num%20site%20para%20a%20minha%20empresa%20ou%20associa%C3%A7%C3%A3o." rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1c-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg><span>Escrever no WhatsApp</span></a></div>
+<!--menu-js--><script>(function(){function f(e){var b=e.target.closest('.burger');if(b){var m=b.parentNode,o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);return}var d=e.target.closest('.ddb');if(d){var l=d.parentNode,o=l.classList.toggle('open');d.setAttribute('aria-expanded',o);document.querySelectorAll('.dd.open').forEach(function(x){if(x!==l)x.classList.remove('open')});return}document.querySelectorAll('.dd.open').forEach(function(x){if(!e.target.closest('.dd'))x.classList.remove('open')})}document.addEventListener('click',f);document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.dd.open,.menu-in.open').forEach(function(x){x.classList.remove('open')})})})()</script>
 </body></html>
