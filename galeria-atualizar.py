@@ -29,6 +29,7 @@ SECCOES = {
     "faturacao":    (2, "Programa de faturação", "Programm für Rechnungen", "Invoicing program", "Programa de facturación"),
     "equipamentos": (3, "Equipamentos (portáteis ReBoot)", "Geräte (ReBoot-Laptops)", "Equipment (ReBoot laptops)", "Equipos (portátiles ReBoot)"),
     "programa":     (4, "Programa de trabalho da BlueMaia", "Das Arbeitsprogramm von BlueMaia", "The BlueMaia work program", "El programa de trabajo de BlueMaia"),
+    "outros-sites": (5, "Outros sites que fiz", "Weitere Websites von mir", "Other websites I made", "Otros sitios web que hice"),
 }
 
 try:
